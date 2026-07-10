@@ -1,11 +1,10 @@
 <!--
-Criar esta seção conforme o Figma.
-
 Ela possui:
 • título
-"Você sabia que existem mais tipos de violência?"
 
+"Você sabia que existem mais tipos de violência?"
 • cinco cards
+
 - Física
 - Patrimonial
 - Moral
@@ -20,6 +19,7 @@ Na parte inferior existe um botão:
 "Entenda mais"
 
 Utilizar:
+
 ✔ AppCard
 ✔ AppButton
 
